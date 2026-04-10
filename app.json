@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Miller AI — Driver",
+    "slug": "miller-ai-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#3ab96a"
+    },
+    "ios": {
+      "bundleIdentifier": "co.uk.milleraidelivery.driver",
+      "infoPlist": {
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Miller AI needs your location to assign deliveries and show customers where you are.",
+        "NSLocationWhenInUseUsageDescription": "Miller AI needs your location to assign deliveries."
+      }
+    },
+    "android": {
+      "package": "co.uk.milleraidelivery.driver",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#3ab96a"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Miller AI Driver to use your location at all times for delivery tracking.",
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ],
+      "expo-notifications",
+      "expo-asset"
+    ]
+  }
+}
